@@ -1,167 +1,109 @@
-# Lim Lok — Portfolio
+<div align="center">
 
-A single-page portfolio site for **Lim Lok**, an IT undergraduate specialising in Cloud Engineering
-at Asia Pacific University (APU).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0512f,100:e08a5f&height=200&section=header&text=Lim%20Lok&fontSize=60&fontColor=ffffff&desc=IT%20Student%20%C2%B7%20Cloud%20Engineering%20%40%20APU&descSize=18&descAlignY=72" alt="Lim Lok" width="100%">
 
-Static HTML, CSS and vanilla JavaScript — no build step, no framework, nothing to install.
-Open `index.html` in a browser and it works.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Hanken+Grotesk&weight=600&size=22&duration=3000&pause=800&color=C0512F&center=true&vCenter=true&width=520&lines=Hi!+I'm+Lim+Lok+%F0%9F%91%8B;IT+student+who+likes+building+things;Cloud+%C2%B7+Full+stack+%C2%B7+Embedded" alt="Typing intro"></a>
 
-**Live site:** https://ziczaczack.github.io/AboutMe/
+<p>
+  <a href="https://ziczaczack.github.io/AboutMe/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-c0512f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="resume/Lim-Lok-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2f2a26?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+  <a href="mailto:ziczaczack@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
----
-
-## Features
-
-| | |
-|---|---|
-| **Single page** | Home, About, Projects, Resume and Contact live in one scrolling document with anchor navigation. |
-| **Responsive** | Four breakpoints from 320px up. The nav collapses to a hamburger drawer below 880px. |
-| **Dark mode** | Toggle in the header. The choice is saved to `localStorage` and applied before first paint, so there is no light-then-dark flash on reload. |
-| **Accent colours** | Three swatches (terracotta / indigo / forest) recolour the whole page. Also persisted. |
-| **Scroll-spy** | The current section is underlined in the nav as you scroll. |
-| **Reveal on scroll** | Sections fade in as they enter the viewport, using `IntersectionObserver` with a viewport-check fallback. |
-| **Accessible** | Skip link, visible focus rings, `aria-expanded` on the menu button, Escape closes the drawer, and `prefers-reduced-motion` is respected. |
-| **Degrades gracefully** | With JavaScript disabled every section is still visible and navigable. |
+</div>
 
 ---
 
-## Project structure
+## 👋 About me
 
-```
-.
-├── index.html          # The whole page: header, hero, about, projects, resume, contact
-├── css/
-│   └── styles.css      # Design tokens, light/dark themes, layout, components, breakpoints
-├── js/
-│   └── main.js         # Theme, drawer, anchor scrolling, scroll-spy, reveal, back-to-top
-├── images/
-│   └── profile.jpg     # Hero portrait (also used as the social preview image)
-├── resume/
-│   ├── resume.html         # Source for the resume, styled for A4 printing
-│   ├── Lim-Lok-Resume.pdf  # The file the Download button serves
-│   └── resume-preview.jpg  # First-page preview shown in the Resume section
-├── docs/               # Design notes and planning documents
-├── .nojekyll           # Tells GitHub Pages to serve the files as-is
-└── README.md
-```
+I'm a dedicated and passionate IT student, equally curious about what happens on the screen and behind it.
 
-There is no `build/` or `dist/` — what is in the repo is what gets served.
+- 🎓 Studying for a **BSc (Hons) in Information Technology**, specialising in **Cloud Engineering**, at **Asia Pacific University (APU)**
+- 📜 **Diploma in IT** from INTI International University & Colleges, CGPA **3.45**
+- 💼 **Intern at OTC Training Centre** (Jan–Apr 2025): registration and admin, building web pages, and automating parts of the outreach work
+- 🌱 Currently exploring cloud / DevOps, full-stack web apps and ESP32 embedded projects
 
----
+## 🛠️ Tech stack
 
-## Running it locally
+<p align="center"><b>Frontend</b><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend">
+</p>
+<p align="center"><b>Backend & data</b><br>
+  <img src="https://skillicons.dev/icons?i=python,flask,java,cpp,php,postgres,supabase,sqlite" alt="Backend and data">
+</p>
+<p align="center"><b>Tools & platforms</b><br>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,vscode,arduino" alt="Tools and platforms">
+</p>
 
-Double-clicking `index.html` works for most things. To exercise it exactly as GitHub Pages
-serves it, run a local web server from the project root:
+## 🚀 Featured projects
 
-```bash
-# Python 3
-python -m http.server 8000
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 Trade Journal</h3>
+      <img src="https://img.shields.io/badge/Featured-c0512f?style=flat-square"> <img src="https://img.shields.io/badge/Live-2ea44f?style=flat-square">
+      <p>A full-stack journal for traders: import trades from CSV, write up each trading day, tag mistakes and see what they cost, and track performance with an analytics dashboard, calendar heat map and setup playbooks. CI runs lint, type-check, tests and build on every push.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Supabase</code> <code>Vitest</code></p>
+      <a href="https://trade-journal-kappa-cyan.vercel.app">🌐 Live site</a> · <a href="https://github.com/ziczaczack/TradeJournal">💻 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📟 ESP32 touchscreen projects</h3>
+      <img src="https://img.shields.io/badge/Embedded-4f5bd5?style=flat-square"> <img src="https://img.shields.io/badge/IoT-3a7d44?style=flat-square">
+      <p>Experiments on an ESP32 board with a touchscreen: a phone web page that controls an RGB LED in two-way sync with on-screen sliders, a live weather display from the Open-Meteo API, and a Bluetooth media remote for my PC.</p>
+      <p><code>C++</code> <code>Arduino</code> <code>Wi-Fi</code> <code>Bluetooth LE</code> <code>REST / JSON</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Inventory Management System</h3>
+      <img src="https://img.shields.io/badge/Capstone-8a6d3b?style=flat-square">
+      <p>My diploma capstone: a basic inventory management system built with Flask and SQLite to track stock.</p>
+      <p><code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML/CSS/JS</code></p>
+      <a href="https://github.com/ziczaczack/capstone">💻 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ More</h3>
+      <p>See everything else I'm building on my <a href="https://github.com/ziczaczack?tab=repositories">GitHub</a>.</p>
+    </td>
+  </tr>
+</table>
 
-# or Node
-npx serve .
-```
+## 📊 GitHub stats
 
-Then open <http://localhost:8000>.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ziczaczack&show_icons=true&hide_border=true&title_color=c0512f&icon_color=c0512f&include_all_commits=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziczaczack&layout=compact&hide_border=true&title_color=c0512f&langs_count=6" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ziczaczack&hide_border=true&ring=c0512f&fire=c0512f&currStreakLabel=c0512f" alt="GitHub streak">
+</p>
 
----
+## 📄 Resume
 
-## Deploying to GitHub Pages
+<a href="resume/Lim-Lok-Resume.pdf"><img src="resume/resume-preview.jpg" alt="First page of Lim Lok's resume" width="320" align="right"></a>
 
-The site is served straight from the repository — no workflow or build step required.
+Education, experience, projects and skills on a single page.
 
-1. Push your changes to the `main` branch.
-2. On GitHub, open **Settings → Pages**.
-3. Under **Build and deployment**, set:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`, folder `/ (root)`
-4. Save. The first deploy takes a minute or two, after which the site is live at
-   `https://ziczaczack.github.io/AboutMe/`.
+- 📥 [Download PDF](resume/Lim-Lok-Resume.pdf)
+- 🌐 [View it on the portfolio site](https://ziczaczack.github.io/AboutMe/#resume)
 
-Every later push to `main` redeploys automatically.
+<br clear="right">
 
-### Custom domain
+## 📬 Let's connect
 
-Add a file named `CNAME` at the repository root containing only your domain
-(e.g. `limlok.dev`), then point a `CNAME` DNS record at `ziczaczack.github.io`.
+I'm always open to discussing new projects or opportunities. The fastest way to reach me is email.
 
----
-
-## Editing the content
-
-Everything is plain HTML — no templating to learn.
-
-| To change | Edit |
-|---|---|
-| Name, headline, intro | The `.hero` section in `index.html` |
-| Portrait | Replace `images/profile.jpg` (4:5 portrait, about 960 × 1200) |
-| Bio and skill icons | `#about` — icons come from [devicon](https://devicon.dev) via jsDelivr |
-| Projects | `#projects` — one `<article class="project-card">` block per project |
-| Resume | See "Updating the resume" below |
-| Email and socials | `#contact` and the footer |
-| Colours, spacing, fonts | The `:root` and `html[data-theme="dark"]` token blocks at the top of `css/styles.css` |
-
-**Adding a project:** duplicate an existing `.project-card` article, then swap the image,
-title, description, tech line and repo URL. The grid reflows on its own. The card with
-`is-featured` spans the full row; projects without a screenshot use an inline SVG cover whose
-colours come from the theme tokens (the `.ill-*` classes in `css/styles.css`).
-
-**Updating the resume:** edit `resume/resume.html`, open it in Chrome and choose
-**Print → Save as PDF** (A4, margins *None*, background graphics on), saving over
-`resume/Lim-Lok-Resume.pdf`. Then refresh `resume/resume-preview.jpg` with a screenshot of the
-first page. This folder is public, so never put a home address or phone number in the resume.
-
-**Changing the nav breakpoint:** it lives in two places that must agree — the
-`@media (max-width: 880px)` block in `css/styles.css` and the `BREAKPOINT` constant in
-`js/main.js`. Both are commented.
+<p>
+  <a href="mailto:ziczaczack@gmail.com"><img src="https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/lim-lok-90b892341/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ziczaczack"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://discordapp.com/users/857582786218164244"><img src="https://img.shields.io/badge/Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/sillyjayyyyy"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.facebook.com/master.lim27/"><img src="https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+</p>
 
 ---
 
-## How the tricky parts work
+<sub>🧰 This repo is also the source of my portfolio website. Notes on how the site is built and deployed are in <a href="docs/DEVELOPMENT.md">docs/DEVELOPMENT.md</a>.</sub>
 
-Two bits of `js/main.js` are worth knowing about before you edit them:
-
-**Anchor scrolling is handled manually, not by the browser.** The mobile drawer sits in normal
-flow inside the sticky header, so a native `#section` jump is computed while the drawer is still
-open — then the drawer collapses and drags the whole page up by its height, leaving you well
-past the section you asked for. Instead the header height is measured *before* the drawer
-closes and used as the scroll offset: it is simultaneously the sticky bar to clear and the exact
-amount the page is about to shift.
-
-**The drawer's height comes from its own content.** `max-height` is set from `scrollHeight`
-rather than a hard-coded value, so adding a fifth nav link can never clip it.
-
----
-
-## External resources
-
-The page is self-contained apart from these third-party assets, all loaded over HTTPS:
-
-- **Google Fonts** — Newsreader (serif) and Hanken Grotesk (sans)
-- **devicon via jsDelivr** — technology and social icons
-- **SVG Repo** — Discord icon
-- **Imgur** — Inventory Management System screenshot
-
-If any of these ever go away the page still renders; you would just lose that image or fall back
-to a system font.
-
----
-
-## Browser support
-
-Modern evergreen browsers (Chrome, Edge, Firefox, Safari). The layout uses CSS Grid, custom
-properties, `aspect-ratio` and `color-mix()` — the last is the newest and needs Chrome/Edge 111+,
-Firefox 113+ or Safari 16.2+. Older browsers lose some translucency and tinted borders, but the
-page stays fully readable and usable.
-
----
-
-## History
-
-This began as a four-page site (`index` / `about` / `projects` / `contact`) sharing a stylesheet
-and nav. It was consolidated into this single scrolling page; the old pages remain in the Git
-history if they are ever needed.
-
----
-
-© 2026 Lim Lok. All rights reserved.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e08a5f,100:c0512f&height=100&section=footer" width="100%" alt="">
